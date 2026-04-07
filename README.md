@@ -1,6 +1,6 @@
 # 🧠 LLM Wiki
 
-A second brain that actually maintains itself.
+**LLM Wiki** is a personal knowledge base that runs inside [Obsidian](https://obsidian.md) and is maintained entirely by [Claude Code](https://claude.com/claude-code) (AI coding agent). You feed it raw sources - meeting transcripts, Slack threads, documents - and it builds a structured, cross-referenced wiki that stays up to date automatically. Think of it as a Second Brain where the AI handles all the organizing, so you only read and ask questions.
 
 > **How it works in 4 lines:**
 > 1. You drop a transcript or notes into `_inbox/`
