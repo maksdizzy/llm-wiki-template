@@ -1,4 +1,4 @@
-# LLM Wiki
+# 🧠 LLM Wiki
 
 A second brain that actually maintains itself.
 
@@ -8,9 +8,11 @@ A second brain that actually maintains itself.
 > 3. Claude extracts everything and updates the wiki
 > 4. You open Obsidian and read the result
 >
-> Obsidian is read-only for you. Claude is the only writer. You never edit wiki files directly - you tell Claude what changed, and it handles the rest.
+> **Obsidian is read-only for you.** Claude is the only writer. You never edit wiki files directly - you tell Claude what changed, and it handles the rest.
 
-## The idea
+## 💡 The idea
+
+![Before vs After](_readme_assets/before-after.png)
 
 You talk to a lot of people. Meetings, Slack threads, documents, calls - information flows in constantly, and most of it quietly disappears. Before a meeting, you scramble to recall what was promised, what was decided, and what's stuck. You know the context exists somewhere - across transcripts, threads, notes - but piecing it together every time is exhausting.
 
@@ -24,22 +26,19 @@ The division of labor is simple. You source the information and ask the right qu
 
 This particular template is optimized for **managing communication across many people** - consulting engagements, cross-functional projects, client relationships - any situation where you need the full picture of who said what, what was decided, what's stuck, and what's coming up next.
 
-## Setup
+## 🚀 Setup
 
 The repo contains just two files: `CLAUDE.md` (the schema) and `README.md` (this file). Everything else is created by Claude during setup.
 
 ### 1. Get the files
 
-Clone the repo or just download `CLAUDE.md` and `README.md` into an empty folder:
+Download the ZIP archive from GitHub (**Code** -> **Download ZIP**), unzip it, and move the extracted folder to where you want your wiki to live. Rename it if needed (e.g. `my-wiki`).
 
-```bash
-git clone <this-repo> my-client-wiki
-cd my-client-wiki
-```
+> Don't copy individual files out of the archive - move the whole folder. This keeps images and internal references intact.
 
 ### 2. Open in Obsidian
 
-Open the folder as a vault in Obsidian: **Open folder as vault** -> select `my-client-wiki`.
+Open the folder as a vault in Obsidian: **Open folder as vault** -> select `my-wiki`.
 
 ### 3. Install Claudian
 
@@ -74,7 +73,7 @@ Claude reads `CLAUDE.md`, creates the full directory structure (folders, templat
 
 Drop a transcript or notes into `_inbox/`, say `ingest`. The wiki starts building.
 
-## Daily workflow
+## 📅 Daily workflow
 
 ### 1. After a meeting or discussion
 
@@ -157,7 +156,7 @@ lint wiki
 
 Claude checks for: stale workstreams (no updates in 14+ days), open questions older than 30 days, orphan pages, broken links, frontmatter errors. Auto-fixes what it can, reports the rest.
 
-## What gets extracted
+## 🔍 What gets extracted
 
 Claude doesn't just summarize - it captures everything:
 
@@ -170,46 +169,48 @@ Claude doesn't just summarize - it captures everything:
 - **Every number** - team sizes, costs, timelines, volumes
 - **Post-meeting sidebars** (when one person leaves and others keep talking - often the most candid content)
 
-## Vault structure
+![Dashboard example](_readme_assets/dashboard-mockup.jpg)
+
+## 📁 Vault structure
 
 ```
-my-client-wiki/
-├── CLAUDE.md               # Schema - how the wiki works (edit to customize)
+my-wiki/
+├── CLAUDE.md               # Schema - how the wiki works
 ├── README.md               # This file
-├── Overview.md             # Dashboard - the one page to check daily
-├── Index.md                # Catalog of all wiki pages
-├── Log.md                  # Chronological event + wiki change log
+├── Overview.md             # 📊 Dashboard - the one page to check daily
+├── Index.md                # 📑 Catalog of all wiki pages
+├── Log.md                  # 📝 Chronological event + wiki change log
 │
-├── _inbox/                 # Drop raw sources here
-├── _sources/               # Archived sources after ingest (don't touch)
-├── _workspace/             # Your personal scratch space (preps, drafts)
+├── _inbox/                 # 📥 Drop raw sources here
+├── _sources/               # 🔒 Archived sources after ingest (don't touch)
+├── _workspace/             # ✏️ Your personal scratch space (preps, drafts)
 │
-├── people/                 # One page per key contact
-├── decisions/              # Named decisions with rationale
-├── workstreams/            # Active work threads with action items
-├── questions/              # Open questions and research threads
-└── templates/              # Page templates (used by Claude)
+├── people/                 # 👤 One page per key contact
+├── decisions/              # ✅ Named decisions with rationale
+├── workstreams/            # 🔄 Active work threads with action items
+├── questions/              # ❓ Open questions and research threads
+└── templates/              # 📋 Page templates (used by Claude)
 ```
 
 ### Page types
 
 | Type | Question it answers | Example |
 |---|---|---|
-| **Person** | Who is this, what do they care about, what have they said? | `people/John Smith.md` |
-| **Decision** | What was decided, why, what alternatives were rejected? | `decisions/Use PostgreSQL over MongoDB.md` |
-| **Workstream** | What's the status of this work, what are the next steps? | `workstreams/API Integration.md` |
-| **Question** | What's unresolved, what do we know so far? | `questions/Migration ownership.md` |
+| 👤 **Person** | Who is this, what do they care about, what have they said? | `people/John Smith.md` |
+| ✅ **Decision** | What was decided, why, what alternatives were rejected? | `decisions/Use PostgreSQL over MongoDB.md` |
+| 🔄 **Workstream** | What's the status of this work, what are the next steps? | `workstreams/API Integration.md` |
+| ❓ **Question** | What's unresolved, what do we know so far? | `questions/Migration ownership.md` |
 
 ### Key files
 
 | File | What it is | When to read |
 |---|---|---|
-| **Overview.md** | Dashboard with full status snapshot | Before meetings, daily scan |
-| **Log.md** | Every event + every wiki change, chronologically | When you need the full timeline |
-| **Index.md** | All wiki pages organized by type | When browsing by category |
-| **CLAUDE.md** | The schema that controls everything | When you want to change how the wiki works |
+| 📊 **Overview.md** | Dashboard with full status snapshot | Before meetings, daily scan |
+| 📝 **Log.md** | Every event + every wiki change, chronologically | When you need the full timeline |
+| 📑 **Index.md** | All wiki pages organized by type | When browsing by category |
+| ⚙️ **CLAUDE.md** | The schema that controls everything | When you want to change how the wiki works |
 
-## Commands reference
+## 💬 Commands reference
 
 | Command | What happens |
 |---|---|
@@ -223,7 +224,7 @@ my-client-wiki/
 
 **Every command shows proposed changes and waits for your confirmation before modifying anything.**
 
-## Source types
+## 📎 Source types
 
 | What you have | What to do |
 |---|---|
@@ -235,14 +236,14 @@ my-client-wiki/
 
 Sources can be in any language. Wiki content is always written in English.
 
-## Rules
+## 📋 Rules
 
-- **Don't edit wiki pages manually.** Tell Claude what to change - this keeps the Log accurate.
-- **`_sources/` is immutable.** Archived originals, never modified.
-- **`_inbox/` is a drop zone.** Files go in, get processed, move to `_sources/`.
-- **`_workspace/` is yours.** Ask Claude to "save this" and it goes there. Not indexed, not part of the wiki.
+- ✅ **Don't edit wiki pages manually.** Tell Claude what to change - this keeps the Log accurate.
+- 🔒 **`_sources/` is immutable.** Archived originals, never modified.
+- 📥 **`_inbox/` is a drop zone.** Files go in, get processed, move to `_sources/`.
+- ✏️ **`_workspace/` is yours.** Ask Claude to "save this" and it goes there. Not indexed, not part of the wiki.
 
-## Customization
+## 🔧 Customization
 
 Everything is controlled by `CLAUDE.md`. Don't edit it manually - tell Claude what you want to change:
 
@@ -263,7 +264,9 @@ Claude will update `CLAUDE.md`, add templates, and adjust its behavior according
 
 Common customizations: adding a task manager (Linear, Jira, Asana), new page types, extraction rules for your domain, language changes, dashboard layout.
 
-## How it works (for the curious)
+## 🏗️ How it works (for the curious)
+
+![How it works](_readme_assets/flow-diagram.jpg)
 
 The wiki follows the three-layer architecture from Karpathy's LLM Wiki pattern:
 
@@ -275,3 +278,6 @@ Each `ingest` reads a source, extracts structured data, and upserts across multi
 
 The key insight: the wiki is a **persistent, compounding artifact**. Context accumulates instead of being re-derived on each conversation. After 20 ingested sources, Claude knows every person, every decision, every open thread - and can answer questions that span months of history.
 
+## 📄 License
+
+MIT License. See [LICENSE](LICENSE) for details.
